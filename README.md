@@ -45,6 +45,7 @@
 - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
 - [Tenon](https://tenon.io/) - An API-based accessibility testing tool.
 - [Holm Digital Accessibility Engine](https://www.npmjs.com/package/@holmdigital/engine) - WCAG testing engine with compliance mapping for EN 301 549 and national accessibility laws.
+- [TagLint](https://taglint.com/pdf-accessibility-checker) - Browser-local PDF/UA triage and batch remediation workbench (18/87 machine-testable Matterhorn 1.1 failure conditions, 3 advisory checks, 47-item manual checklist, zero uploads) designed as Stage 1 before PAC 2026 or veraPDF.
 
 ## Designing for Accessibility
 
