@@ -40,6 +40,7 @@
 
 - [Axe](https://www.deque.com/axe/) - Accessibility testing tool that integrates with browsers.
 - [Lighthouse](https://developers.google.com/web/tools/lighthouse) - Google's tool for auditing performance and accessibility.
+- [medical-site-audit](https://github.com/jason11758/medical-site-audit) - Zero-dependency MIT CLI that audits medical, dental, and therapy websites for basic WCAG checks, tracking pixels, security headers, MedicalClinic JSON-LD, robots.txt, and llms.txt. Runs locally with zero telemetry or account required.
 - [WAVE](https://wave.webaim.org/) - Web accessibility evaluation tool by WebAIM.
 - [Pa11y](https://pa11y.org/) - Automated accessibility testing tool.
 - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
