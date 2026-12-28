@@ -1,41 +1,91 @@
-doc "Awesome Name" {
+doc "Awesome Web Accessibility" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of awesome resources, tools, and tips to improve web accessibility.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - [Web Accessibility Initiative (WAI)](https://www.w3.org/WAI/) - The W3C's Web Accessibility Initiative with comprehensive resources.
+    | - [A11y Project](https://www.a11yproject.com/) - A community-driven effort to make web accessibility easier.
+    | - [WebAIM](https://webaim.org/) - Articles, tutorials, and tools for web accessibility.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Guidelines & Standards" {
+    | - [WCAG 2.1](https://www.w3.org/TR/WCAG21/) - Web Content Accessibility Guidelines.
+    | - [ARIA Authoring Practices](https://www.w3.org/TR/wai-aria-practices/) - Best practices for implementing ARIA.
+    | - [Section 508 Standards](https://www.section508.gov/create/standards) - Accessibility standards for federal websites in the United States.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Accessibility Testing Tools" {
+    | - [Axe](https://www.deque.com/axe/) - Accessibility testing tool that integrates with browsers.
+    | - [Lighthouse](https://developers.google.com/web/tools/lighthouse) - Google's tool for auditing performance and accessibility.
+    | - [WAVE](https://wave.webaim.org/) - Web accessibility evaluation tool by WebAIM.
+    | - [Pa11y](https://pa11y.org/) - Automated accessibility testing tool.
+    | - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
+    | - [Tenon](https://tenon.io/) - An API-based accessibility testing tool.
+    | - [Holm Digital Accessibility Engine](https://www.npmjs.com/package/@holmdigital/engine) - WCAG testing engine with compliance mapping for EN 301 549 and national accessibility laws.
+  }
+
+  section "Designing for Accessibility" {
+    | - [Color Contrast Checker](https://webaim.org/resources/contrastchecker/) - Tool to check text color contrast against WCAG standards.
+    | - [Inclusive Design Principles](https://www.inclusivedesigntoolkit.com/) - Practical advice for designing inclusive and accessible user interfaces.
+    | - [Accessible Forms](https://www.smashingmagazine.com/2017/11/guide-accessible-forms/) - Guide on creating accessible forms.
+  }
+
+  section "Accessible Components & Libraries" {
+    | - [Inclusive Components](https://inclusive-components.design/) - Examples and tutorials for building inclusive, accessible components.
+    | - [React Accessible Accordion](https://github.com/springload/react-accessible-accordion) - A React component that follows accessibility best practices.
+    | - [Angular Accessibility](https://angular.io/guide/accessibility) - Accessibility guidelines for Angular applications.
+    | - [A11y Dialog](https://a11y-dialog.netlify.app/) - A lightweight, accessible dialog component.
+    | - [@holmdigital/components](https://www.npmjs.com/package/@holmdigital/components) - Accessible React component library with built-in regulatory compliance and a 12-locale accessibility-statement component.
+  }
+
+  section "Articles & Tutorials" {
+    | - [Accessibility for Beginners](https://www.freecodecamp.org/news/accessibility-for-beginners/) - A beginner's guide to web accessibility.
+    | - [How to Meet WCAG](https://www.w3.org/WAI/WCAG21/quickref/) - Quick reference guide on how to meet WCAG.
+    | - [Accessible SVGs](https://css-tricks.com/accessible-svgs/) - Best practices for creating accessible SVGs.
+    | - [Writing Accessible HTML](https://web.dev/accessible/) - How to write HTML that adheres to accessibility standards.
+    | - [Add WebVTT captions to self-hosted HTML video](https://kit.chcbz.net/caption-preflight/webvtt-for-html-video.html) - Tutorial for attaching a captions track and checking the served WebVTT response, with a downloadable sample.
+  }
+
+  section "Books" {
+    | - *[Accessibility for Everyone](https://abookapart.com/products/accessibility-for-everyone)* by Laura Kalbag - A guide on making digital content accessible.
+    | - *[Inclusive Design Patterns](https://inclusive-components.design/book/)* by Heydon Pickering - Strategies for designing accessible UI patterns.
+    | - *[Designing for Accessibility](https://shop.smashingmagazine.com/products/designing-for-accessibility)* by Sarah Horton and Whitney Quesenbery - A comprehensive guide to designing accessible websites.
+  }
+
+  section "Courses & Certifications" {
+    | - [edX: Introduction to Web Accessibility](https://www.edx.org/course/web-accessibility-introduction) - A free course on the fundamentals of web accessibility.
+    | - [Deque University](https://dequeuniversity.com/) - Comprehensive accessibility training and certifications.
+    | - [Google's Web Accessibility Course](https://web.dev/accessible/) - Free course on accessibility best practices.
+  }
+
+  section "Podcasts" {
+    | - [A11y Rules Podcast](https://a11yrules.com/) - Conversations about web accessibility.
+    | - [The A11y Project Podcast](https://a11yproject.com/podcast/) - Discussions on accessibility topics.
+    | - [Accessible Design Podcast](https://www.designmattersmedia.com/shows/accessibility) - Focus on accessible design practices.
+  }
+
+  section "Communities" {
+    | - [WebAIM Mailing List](https://webaim.org/discussion/) - A mailing list for discussing web accessibility.
+    | - [A11y Slack](https://a11y.slack.com/) - A Slack community for web accessibility professionals.
+    | - [Accessibility on Stack Overflow](https://stackoverflow.com/questions/tagged/accessibility) - A community of developers focused on accessibility.
+  }
+
+  section "Conferences & Events" {
+    | - [CSUN Assistive Technology Conference](https://www.csun.edu/cod/conference/sessions/) - One of the largest accessibility conferences in the world.
+    | - [Inclusive Design 24 (#ID24)](https://inclusivedesign24.org/) - A free online conference on inclusive design and accessibility.
+    | - [Axe-con](https://www.deque.com/axe-con/) - A free virtual conference on digital accessibility.
   }
 
   section "Contribute" {
@@ -45,17 +95,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
