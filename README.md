@@ -43,6 +43,7 @@
 - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
 - [Tenon](https://tenon.io/) - An API-based accessibility testing tool.
 - [Holm Digital Accessibility Engine](https://www.npmjs.com/package/@holmdigital/engine) - WCAG testing engine with compliance mapping for EN 301 549 and national accessibility laws.
+- [WP Conforme](https://wp-conforme.fr/) - Free checker for WordPress sites (French-language): scans the initial HTML and legal pages for basic accessibility issues (page language, images without alternative text, form labels), cookie consent and basic security, with evidence and a fix suggestion for each finding.
 
 ## Designing for Accessibility
 
